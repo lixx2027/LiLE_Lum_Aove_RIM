@@ -6,10 +6,12 @@ Lum-1 v1.9 系列技术研究报告（中英文双语）— 面向零成本本�
 
 ## 文档
 
-| 文件 | 语言 | 说明 |
-| --- | --- | --- |
-| [Lum-1_v1.9系列技术研究报告_中文论文.docx](./Lum-1_v1.9系列技术研究报告_中文论文.docx) | 中文 | 中文论文版 |
-| [Lum-1_v1.9_series_Technical_Report_EN.docx](./Lum-1_v1.9_series_Technical_Report_EN.docx) | English | 英文技术报告版 |
+| 文件 | 语言 | 格式 | 说明 |
+| --- | --- | --- | --- |
+| [Lum-1_v1.9系列技术研究报告_中文论文.docx](./Lum-1_v1.9系列技术研究报告_中文论文.docx) | 中文 | Word | 中文论文版，可编辑 |
+| [Lum-1_v1.9系列技术研究报告_中文论文.pdf](./Lum-1_v1.9系列技术研究报告_中文论文.pdf) | 中文 | PDF | 中文论文版，25 页，A4 |
+| [Lum-1_v1.9_series_Technical_Report_EN.docx](./Lum-1_v1.9_series_Technical_Report_EN.docx) | English | Word | 英文技术报告版，可编辑 |
+| [Lum-1_v1.9_series_Technical_Report_EN.pdf](./Lum-1_v1.9_series_Technical_Report_EN.pdf) | English | PDF | 英文技术报告版，42 页，A4 |
 
 ## 摘要
 
